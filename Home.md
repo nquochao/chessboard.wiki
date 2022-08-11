@@ -800,7 +800,7 @@ N0 | Steps | Descriptin
   | Cavalier |  
   | Scottish   Opening |  
 
-
+More : https://github.com/nquochao/chessboard/blob/main/docs/ChessBoard.pdf
 
 <!--EndFragment-->
 </body>
